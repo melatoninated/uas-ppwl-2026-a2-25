@@ -13,6 +13,8 @@ mengunggah hasilnya ke repo GitHub privat Anda, lalu men-deploy aplikasinya ke h
 > |---|---|---|
 > | Admin (demo, hanya bisa melihat) | `demo.admin@mobilku.test` | `demo12345` |
 > | Buyer (demo, hanya bisa melihat) | `demo.buyer@mobilku.test` | `demo12345` |
+> | Admin deployment wasmer | `admin123@mobilku.test`| `praktikan123`|
+> | Buyer deployment wasmer | `buyer123@mobilku.test`| `praktikan123`|
 >
 > Situs acuan dipakai bersama oleh semua peserta, sehingga akun demo **tidak menyimpan perubahan
 > apa pun**. Anda tetap bisa membuka semua halaman dan menekan tombol Simpan untuk melihat pesan
